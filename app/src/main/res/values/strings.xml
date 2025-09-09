@@ -1,0 +1,10 @@
+<resources>
+    <string name="app_name">BelajarDb</string>
+    <string name="title_activity_home_screen">HomeScreen</string>
+    <string name="title_activity_tambah_data_screen">TambahDataScreen</string>
+    <string name="title_activity_edit_data_screen">EditDataScreen</string>
+    <string name="title_activity_hom_screen">HomScreen</string>
+    <string name="title_activity_lihat_biodata_screen">LihatBiodataScreen</string>
+    <string name="title_activity_login_screen">LoginScreen</string>
+    <string name="title_activity_register_screen">RegisterScreen</string>
+</resources>
